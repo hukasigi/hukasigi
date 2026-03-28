@@ -1,3 +1,5 @@
-# Hello, I'm hukasigi! 👋
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=hukasigi&show_icons=true&locale=ja&layout=compact&theme=chartreuse-dark" alt="Top Languages" /></p>
 
-I'm a software developer passionate about open-source projects and web development.
+<img src="https://github-readme-stats.vercel.app/api?username=hukasigi&show_icons=true&locale=ja&theme=chartreuse-dark" alt="GitHub Stats" width="410" /></p>
+
+<img src="https://github-profile-trophy.vercel.app/?username=hukasigi&theme=juicyfresh&no-bg=true" />
