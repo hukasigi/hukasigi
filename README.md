@@ -1,21 +1,22 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="hukasigi — Engineering student, Japan"/>
+  <img src="./assets/profile-hero.svg" width="100%" alt="hukasigi — Engineering student in Japan"/>
 </p>
 
-工学を学んでいます。  
-物理現象と計算機に興味があります。
+I'm an engineering student interested in how computation can help us understand and simulate physical phenomena.
 
-Engineering student interested in computation and physical phenomena.
+### Interests
 
----
+<p align="center">
+  <img src="./assets/research-fields.svg" width="100%" alt="Artificial intelligence, quantum computing and robotics"/>
+</p>
 
-**01 / Interests**
+### Experience
 
-Artificial intelligence · Quantum computing · Physical simulation
+Developed motion control software for a three-wheel independent steering robot in a student robotics club.
 
-**02 / Experience**
+### Currently learning
 
-Robotics — Embedded programming and motion control.
+Python, mathematics, and the fundamentals of quantum computing.
 
 ---
 
