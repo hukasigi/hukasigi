@@ -1,31 +1,18 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" width="100%" alt="hukasigi — Engineering, Research and Development"/>
+  <img src="./assets/profile-hero.svg" width="100%" alt="hukasigi — Engineering student"/>
 </p>
 
-Engineering student exploring the intersection of software and the physical world.
+Engineering student in Japan. Curious about how computing can help us understand the physical world.
 
-## Research interests
+## Interests
 
 <p align="center">
   <img src="./assets/research-fields.svg" width="100%" alt="Artificial intelligence, quantum computing and robotics"/>
 </p>
 
-## Tech stack
+## Currently learning
 
-<p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="C++, ESP32, Git, Linux and Python (learning)"/>
-</p>
-
-## Current focus
-
-```yaml
-learning:
-  - Python & scientific computing
-  - Quantum computing fundamentals
-exploring:
-  - AI for physical systems
-  - Embedded systems & motion control
-```
+Taking small steps into programming, mathematics, and quantum computing.
 
 ## Activity
 
